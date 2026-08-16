@@ -1,3 +1,5 @@
+
+
 # Distract-Bench
 
 Distract-Bench is a benchmark for evaluating robustness to
@@ -86,6 +88,8 @@ answer incorrectly.
 | FanqingM__MM-Eureka-Qwen-7B | 506 | 71.9% | 111 / 21.9% | 61 / 55.0% | 50 / 9.9% | 45.0% | 76.7% | 35.2% |
 | Qwen__Qwen2.5-VL-7B-Instruct | 505 | 73.7% | 96 / 19.0% | 51 / 53.1% | 45 / 8.9% | 46.9% | 78.5% | 33.8% |
 | Qwen__Qwen3-VL-8B-Instruct | 506 | 83.6% | 190 / 37.5% | 148 / 77.9% | 42 / 8.3% | 22.1% | 87.0% | 50.6% |
+
+The `Qwen__Qwen2.5-VL-7B-Instruct` row has `n=505` because one DRR parse/error verdict was excluded.
 
 HFR by model, with DRR shown as reference markers:
 
